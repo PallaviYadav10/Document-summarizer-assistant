@@ -4,7 +4,7 @@ import pdfplumber
 import pytesseract
 from PIL import Image
 
-summarizer=pipeline("summarization")
+summarizer = pipeline("summarization", model="sshleifer/distilbart-cnn-12-6")
 
 st.title("Document Summary Assistant")
 
